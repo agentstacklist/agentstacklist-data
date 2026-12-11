@@ -1,20 +1,20 @@
 <h1 align="center">AgentStackList Data</h1>
-<p align="center">An open dataset of 107 SaaS tools rated for AI coding agents, from <a href="https://agentstacklist.com">AgentStackList</a>.</p>
+<p align="center">An open dataset of 111 SaaS tools rated for AI coding agents, from <a href="https://agentstacklist.com">AgentStackList</a>.</p>
 <p align="center">
 <img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue" alt="License: CC BY 4.0">
-<img src="https://img.shields.io/badge/tools-107-brightgreen" alt="Tools: 107">
-<img src="https://img.shields.io/badge/last%20updated-2026--11--02-informational" alt="Last updated: 2026-11-02">
+<img src="https://img.shields.io/badge/tools-111-brightgreen" alt="Tools: 111">
+<img src="https://img.shields.io/badge/last%20updated-2026--12--11-informational" alt="Last updated: 2026-12-11">
 </p>
 
 ## What is this?
 
-Every tool on [agentstacklist.com](https://agentstacklist.com) is checked for how well it works with AI coding agents (Claude Code, Codex, Cursor, GitHub Copilot and Antigravity): whether it ships an MCP server, an agent skill or plugin, and how much setup it needs. This repo publishes those ratings as plain JSON and CSV so you can build on them.
+Every tool on [agentstacklist.com](https://agentstacklist.com) is checked for how well it works with AI coding agents (Claude Code, Codex, Cursor, GitHub Copilot and Antigravity): whether it ships an MCP server, an agent skill or plugin, and how much setup it needs. This repo publishes those ratings as plain JSON and CSV so you can build on them. For copy-paste setup snippets for the 90 verified official MCP servers, see [mcp-configs](https://github.com/agentstacklist/mcp-configs).
 
 ## Files
 
 | File | Description |
 |---|---|
-| `tools.json` | All 107 tools with per-agent scores |
+| `tools.json` | All 111 tools with per-agent scores |
 | `tools.csv` | Same data, flat (no per-agent scores) |
 | `schema.json` | JSON Schema (draft 2020-12) for `tools.json` |
 | `LICENSE` | CC BY 4.0 |
@@ -62,28 +62,28 @@ How scores are made: [agentstacklist.com/methodology](https://agentstacklist.com
 
 | Category | Tools |
 |---|---|
-| database | 12 |
+| database | 13 |
 | monitoring | 11 |
 | payments | 8 |
 | testing | 8 |
 | hosting | 7 |
-| productivity | 6 |
+| productivity | 7 |
+| cms | 6 |
 | storage | 6 |
+| analytics | 5 |
 | ci-cd | 5 |
-| cms | 5 |
 | crm | 5 |
-| analytics | 4 |
+| ai-apis | 4 |
 | auth | 4 |
 | email | 4 |
 | search | 4 |
-| ai-apis | 4 |
 | background-jobs | 3 |
 | vector-db | 3 |
 | ecommerce | 2 |
 | feature-flags | 2 |
 | forms | 2 |
 | maps | 2 |
-| **Total** | **107** |
+| **Total** | **111** |
 
 ## License
 
