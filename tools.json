@@ -177,7 +177,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Connect Claude Code directly to your CockroachDB clusters for hands-on database work — explore schemas, write optimized SQL, debug queries, and manage distributed database clusters. This plugin provides 14 tools across two active MCP backends (self-hosted MCP Toolbox and managed CockroachDB Cloud MCP Server), three specialized agents (DBA, Developer, Operator), 32 skills across 6 operational domains, and built-in safety hooks."
+    "description": "Connect Claude Code directly to your CockroachDB clusters for hands-on database work, explore schemas, write optimized SQL, debug queries, and manage distributed database clusters. This plugin provides 14 tools across two active MCP backends (self-hosted MCP Toolbox and managed CockroachDB Cloud MCP Server), three specialized agents (DBA, Developer, Operator), 32 skills across 6 operational domains, and built-in safety hooks."
   },
   {
     "name": "Redis",
@@ -195,7 +195,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Redis development best practices — data structures, query engine, vector search, caching, and performance optimization"
+    "description": "Redis development best practices, data structures, query engine, vector search, caching, and performance optimization"
   },
   {
     "name": "Appwrite",
@@ -208,12 +208,12 @@
     "has_skill": true,
     "agent_scores": {
       "claude-code": 5,
-      "codex": null,
-      "cursor": null,
-      "github-copilot": null,
-      "antigravity": null
+      "codex": 5,
+      "cursor": 5,
+      "github-copilot": 4,
+      "antigravity": 4
     },
-    "description": "Appwrite tools for Claude Code, including SDK skills, Appwrite MCP servers, and deployment commands."
+    "description": "Appwrite is the open source backend as a service that gives your agent auth, databases, storage, functions, realtime, messaging and hosting in one place, and its official plugin puts all of it inside Claude Code, Codex and Cursor."
   },
   {
     "name": "Stripe",
@@ -249,7 +249,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "PayPal development plugin for Claude — integrate payments, subscriptions, invoices, disputes, and more using PayPal's APIs and MCP server"
+    "description": "PayPal development plugin for Claude, integrate payments, subscriptions, invoices, disputes, and more using PayPal's APIs and MCP server"
   },
   {
     "name": "RevenueCat",
@@ -303,7 +303,7 @@
       "github-copilot": null,
       "antigravity": 3
     },
-    "description": "Netlify platform skills for Claude Code — functions, edge functions, blobs, database, image CDN, forms, config, CLI, frameworks, caching, AI gateway, and deployment."
+    "description": "Netlify platform skills for Claude Code, functions, edge functions, blobs, database, image CDN, forms, config, CLI, frameworks, caching, AI gateway, and deployment."
   },
   {
     "name": "Cloudflare",
@@ -375,7 +375,7 @@
       "github-copilot": 4,
       "antigravity": 4
     },
-    "description": "Agent skills for working with Resend to send and receive emails — email API integration, agent inbox, CLI, React Email components, and deliverability best practices. Includes the Resend MCP server."
+    "description": "Agent skills for working with Resend to send and receive emails, email API integration, agent inbox, CLI, React Email components, and deliverability best practices. Includes the Resend MCP server."
   },
   {
     "name": "PostHog",
@@ -411,7 +411,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Use Amplitude as an expert analyst — instrument Amplitude, discover product opportunities, analyze charts, create dashboards, manage experiments, and understand users and accounts."
+    "description": "Amplitude's official plugin turns Claude Code, Cursor or Codex into a product analyst. The hosted MCP server at mcp.amplitude.com/mcp connects over OAuth and lets the agent query funnels, build charts and dashboards, read experiment results, debug session replays and plan instrumentation in plain English, backed by 37 skills in the official marketplace install."
   },
   {
     "name": "Cloudinary",
@@ -519,7 +519,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Skills, agents, and workflows for Honeycomb observability — query patterns, production investigations, SLOs, OpenTelemetry instrumentation, and Beeline migration. Designed to complement the Honeycomb MCP server."
+    "description": "Skills, agents, and workflows for Honeycomb observability, query patterns, production investigations, SLOs, OpenTelemetry instrumentation, and Beeline migration. Designed to complement the Honeycomb MCP server."
   },
   {
     "name": "Pydantic Logfire",
@@ -555,7 +555,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "New Relic observability intelligence for Claude Code. Investigate APM performance, analyze cloud costs, debug Kubernetes, write NRQL queries, and respond to alerts — all from your terminal using New Relic telemetry data."
+    "description": "New Relic observability intelligence for Claude Code. Investigate APM performance, analyze cloud costs, debug Kubernetes, write NRQL queries, and respond to alerts, all from your terminal using New Relic telemetry data."
   },
   {
     "name": "Grafana Cloud",
@@ -573,7 +573,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Hosted MCP server for AI-assisted Grafana Cloud observability — no local installation required."
+    "description": "Hosted MCP server for AI-assisted Grafana Cloud observability, no local installation required."
   },
   {
     "name": "Clerk",
@@ -595,7 +595,7 @@
   },
   {
     "name": "Trigger.dev",
-    "slug": "trigger-dev",
+    "slug": "triggerdev",
     "category": "background-jobs",
     "url": "https://trigger.dev",
     "page": "https://agentstacklist.com/tools/triggerdev/",
@@ -726,7 +726,7 @@
     "url": "https://plausible.io",
     "page": "https://agentstacklist.com/tools/plausible/",
     "fit_score": 2,
-    "has_mcp": false,
+    "has_mcp": true,
     "has_skill": false,
     "agent_scores": {
       "claude-code": 2,
@@ -744,7 +744,7 @@
     "url": "https://www.lemonsqueezy.com",
     "page": "https://agentstacklist.com/tools/lemon-squeezy/",
     "fit_score": 1,
-    "has_mcp": false,
+    "has_mcp": true,
     "has_skill": false,
     "agent_scores": {
       "claude-code": 1,
@@ -843,7 +843,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Airtable is the database and operations layer for your agents — whether running product, marketing, sales, ops, HR, or a custom business app. It combines structured data with multiplayer visual surfaces (grid, kanban, calendar, gallery, timeline) humans and agents share — plus sync integrations to Jira, Salesforce, Zendesk, Google Drive, Databricks, and the rest of your stack, all backed by enterprise governance. This plugin makes Claude fluent in Airtable: creating bases and schema, working with records, and sharing UI for collaboration. Bundles the official Airtable MCP server."
+    "description": "Airtable is the database and operations layer for your agents, whether running product, marketing, sales, ops, HR, or a custom business app. It combines structured data with multiplayer visual surfaces (grid, kanban, calendar, gallery, timeline) humans and agents share, plus sync integrations to Jira, Salesforce, Zendesk, Google Drive, Databricks, and the rest of your stack, all backed by enterprise governance. This plugin makes Claude fluent in Airtable: creating bases and schema, working with records, and sharing UI for collaboration. Bundles the official Airtable MCP server."
   },
   {
     "name": "Exa",
@@ -951,7 +951,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Agent Skills for Together AI platform — inference, training, embeddings, audio, video, images, function calling, and infrastructure. Covers serverless chat completions, image/video generation, fine-tuning, batch inference, evaluations, sandboxes, dedicated endpoints, and GPU clusters."
+    "description": "Agent Skills for Together AI platform, inference, training, embeddings, audio, video, images, function calling, and infrastructure. Covers serverless chat completions, image/video generation, fine-tuning, batch inference, evaluations, sandboxes, dedicated endpoints, and GPU clusters."
   },
   {
     "name": "Langfuse",
@@ -1149,7 +1149,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Your code review partner. CodeRabbit provides external validation using a specialized AI architecture and 40+ integrated static analyzers—offering a different perspective that catches bugs, security vulnerabilities, logic errors, and edge cases. Context-aware analysis via AST parsing and codegraph relationships. Automatically incorporates CLAUDE.md and project coding guidelines into reviews. Useful after writing or modifying code, before commits, when implementing complex or security-sensitive logic, or when a second opinion would increase confidence in the changes. Returns specific findings with suggested fixes that can be applied immediately. Free to use."
+    "description": "Your code review partner. CodeRabbit provides external validation using a specialized AI architecture and 40+ integrated static analyzers, offering a different perspective that catches bugs, security vulnerabilities, logic errors, and edge cases. Context-aware analysis via AST parsing and codegraph relationships. Automatically incorporates CLAUDE.md and project coding guidelines into reviews. Useful after writing or modifying code, before commits, when implementing complex or security-sensitive logic, or when a second opinion would increase confidence in the changes. Returns specific findings with suggested fixes that can be applied immediately. Free to use."
   },
   {
     "name": "Semgrep",
@@ -1185,7 +1185,7 @@
       "github-copilot": null,
       "antigravity": 5
     },
-    "description": "Automatically enforce SonarQube code quality and security in the agent coding loop — 7,000+ rules, secrets scanning, agentic analysis, and quality gates across 40+ languages. PostToolUse hooks run analysis after every file edit. Pre-tool secrets scanning prevents 450+ patterns from reaching the LLM. Slash commands give on-demand access to quality gate status, coverage, duplication, and dependency risks. Includes SonarQube CLI, MCP Server, skills, hooks, and slash commands."
+    "description": "Automatically enforce SonarQube code quality and security in the agent coding loop, 7,000+ rules, secrets scanning, agentic analysis, and quality gates across 40+ languages. PostToolUse hooks run analysis after every file edit. Pre-tool secrets scanning prevents 450+ patterns from reaching the LLM. Slash commands give on-demand access to quality gate status, coverage, duplication, and dependency risks. Includes SonarQube CLI, MCP Server, skills, hooks, and slash commands."
   },
   {
     "name": "Postman",
@@ -1257,7 +1257,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Official Buildkite skills for Claude Code, Cursor, and other AI coding agents — pipelines, migration, preflight, agent runtime, CLI, and API"
+    "description": "Official Buildkite skills for Claude Code, Cursor, and other AI coding agents, pipelines, migration, preflight, agent runtime, CLI, and API"
   },
   {
     "name": "Mergify",
@@ -1383,7 +1383,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Marketing automation, CRM, and email marketing powered by ActiveCampaign. Manage contacts, campaigns, automations, deals, and get AI-powered marketing insights — all from Claude."
+    "description": "Marketing automation, CRM, and email marketing powered by ActiveCampaign. Manage contacts, campaigns, automations, deals, and get AI-powered marketing insights, all from Claude."
   },
   {
     "name": "Mapbox",
@@ -1414,12 +1414,12 @@
     "has_skill": true,
     "agent_scores": {
       "claude-code": 5,
-      "codex": null,
-      "cursor": null,
-      "github-copilot": null,
+      "codex": 4,
+      "cursor": 4,
+      "github-copilot": 3,
       "antigravity": null
     },
-    "description": "Guide developers through adding maps, places search, geocoding, routing, and other geospatial features with Amazon Location Service, including authentication setup, SDK integration, and best practices."
+    "description": "Amazon Location Service is AWS's geospatial API for maps, place search, geocoding, routing, tracking and geofencing, and the official awslabs plugin gives your coding agent the whole service as one skill. The plugin itself is free and the MCP integration rides on the general AWS MCP server with your AWS credentials."
   },
   {
     "name": "Shopify",
@@ -1473,7 +1473,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Twilio Skills provide procedural knowledge for AI coding agents — which APIs to use, in what order, and what to avoid. Covers SMS, Voice, WhatsApp, Verify, SendGrid, Compliance, and 30+ products."
+    "description": "Twilio Skills provide procedural knowledge for AI coding agents, which APIs to use, in what order, and what to avoid. Covers SMS, Voice, WhatsApp, Verify, SendGrid, Compliance, and 30+ products."
   },
   {
     "name": "ClickHouse",
@@ -1549,7 +1549,7 @@
   },
   {
     "name": "incident.io",
-    "slug": "incident-io",
+    "slug": "incidentio",
     "category": "monitoring",
     "url": "https://incident.io",
     "page": "https://agentstacklist.com/tools/incidentio/",
@@ -1761,7 +1761,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Mercado Pago full-product integration toolkit. One agent routes to four orchestration skills (mp-integrate wizard, mp-webhooks, mp-test-setup, mp-review) that pull every endpoint, payload, and snippet live from the official Mercado Pago MCP server. The MCP must always be connected — there is no offline mode."
+    "description": "Mercado Pago full-product integration toolkit. One agent routes to four orchestration skills (mp-integrate wizard, mp-webhooks, mp-test-setup, mp-review) that pull every endpoint, payload, and snippet live from the official Mercado Pago MCP server. The MCP must always be connected, there is no offline mode."
   },
   {
     "name": "Aiven",
@@ -1775,11 +1775,11 @@
     "agent_scores": {
       "claude-code": 5,
       "codex": null,
-      "cursor": null,
-      "github-copilot": null,
-      "antigravity": null
+      "cursor": 4,
+      "github-copilot": 3,
+      "antigravity": 4
     },
-    "description": "Easily deploy managed PostgreSQL (pg), Kafka, OpenSearch, Clickhouse and other databases, streaming and apps. Free tier available, up and running in minutes."
+    "description": "Aiven's official plugin puts a whole managed data stack inside your coding agent. The hosted MCP server at mcp.aiven.live/mcp lets Claude Code, Cursor or Antigravity deploy and manage PostgreSQL, Kafka, OpenSearch, ClickHouse and Valkey, with browser OAuth and no local server to run."
   },
   {
     "name": "Hostinger",
@@ -1833,7 +1833,7 @@
       "github-copilot": null,
       "antigravity": null
     },
-    "description": "Work with your Box content directly from Claude Code — search files, organize folders, collaborate with your team, and use Box AI to answer questions, summarize documents, and extract data without leaving your workflow."
+    "description": "Work with your Box content directly from Claude Code, search files, organize folders, collaborate with your team, and use Box AI to answer questions, summarize documents, and extract data without leaving your workflow."
   },
   {
     "name": "Dropbox",
@@ -1864,12 +1864,12 @@
     "has_skill": true,
     "agent_scores": {
       "claude-code": 5,
-      "codex": null,
-      "cursor": null,
-      "github-copilot": null,
+      "codex": 5,
+      "cursor": 5,
+      "github-copilot": 4,
       "antigravity": null
     },
-    "description": "Connect to Atlassian products including Jira and Confluence. Search and create issues, access documentation, manage sprints, and integrate your development workflow with Atlassian's collaboration tools."
+    "description": "Atlassian's official plugin connects Claude Code, Codex, Cursor, and VS Code with Copilot to Jira and Confluence through one hosted MCP server, so your agent reads the ticket and its spec page before it writes a line of code."
   },
   {
     "name": "Fullstory",
@@ -1891,7 +1891,7 @@
   },
   {
     "name": "WordPress.com",
-    "slug": "wordpress-com",
+    "slug": "wordpresscom",
     "category": "cms",
     "url": "https://wordpress.com",
     "page": "https://agentstacklist.com/tools/wordpresscom/",
@@ -1924,5 +1924,77 @@
       "antigravity": null
     },
     "description": "Get guidance for integrating video, image and audio generation with the Runway API and official SDKs. Connect to your Runway Dev account to inspect available models and task errors, manage Model Routers and existing real-time avatars, and inspect recorded routing decisions."
+  },
+  {
+    "name": "Cal.com",
+    "slug": "cal-com",
+    "category": "productivity",
+    "url": "https://cal.com",
+    "page": "https://agentstacklist.com/tools/cal-com/",
+    "fit_score": 4,
+    "has_mcp": true,
+    "has_skill": null,
+    "agent_scores": {
+      "claude-code": 4,
+      "codex": 4,
+      "cursor": 4,
+      "github-copilot": null,
+      "antigravity": null
+    },
+    "description": "Cal.com is an open-source scheduling platform. Its hosted MCP server exposes about 89 tools for bookings, availability, and schedules, with a free plan and per-seat Teams pricing."
+  },
+  {
+    "name": "Tinybird",
+    "slug": "tinybird",
+    "category": "analytics",
+    "url": "https://www.tinybird.co",
+    "page": "https://agentstacklist.com/tools/tinybird/",
+    "fit_score": 4,
+    "has_mcp": true,
+    "has_skill": true,
+    "agent_scores": {
+      "claude-code": 4,
+      "codex": null,
+      "cursor": null,
+      "github-copilot": null,
+      "antigravity": null
+    },
+    "description": "Tinybird is a real-time analytics platform over ClickHouse. Its remote MCP server lets an AI agent query a Workspace, call published API Endpoints, and turn questions into SQL, with agent skills via npx."
+  },
+  {
+    "name": "Turso",
+    "slug": "turso",
+    "category": "database",
+    "url": "https://turso.tech",
+    "page": "https://agentstacklist.com/tools/turso/",
+    "fit_score": 5,
+    "has_mcp": true,
+    "has_skill": null,
+    "agent_scores": {
+      "claude-code": 5,
+      "codex": 4,
+      "cursor": 4,
+      "github-copilot": null,
+      "antigravity": null
+    },
+    "description": "Turso is an SQLite-compatible database for apps that need a lightweight database close to users, with replication, branching, and vector search."
+  },
+  {
+    "name": "Framer",
+    "slug": "framer",
+    "category": "cms",
+    "url": "https://www.framer.com",
+    "page": "https://agentstacklist.com/tools/framer/",
+    "fit_score": 4,
+    "has_mcp": true,
+    "has_skill": null,
+    "agent_scores": {
+      "claude-code": 4,
+      "codex": 4,
+      "cursor": 4,
+      "github-copilot": null,
+      "antigravity": null
+    },
+    "description": "Framer MCP lets an AI agent build and edit pages, manage CMS content, and review SEO directly in your Framer projects, with no editor open."
   }
 ]
